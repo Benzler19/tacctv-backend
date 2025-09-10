@@ -1,0 +1,23 @@
+{
+  "development": {
+    "username": "tadev",
+    "password": null,
+    "database": "cim_dev",
+    "host": "183.88.214.11",
+    "dialect": "postgres"
+  },
+  "test": {
+    "username": "tadev",
+    "password": "",
+    "database": "cim_dev",
+    "host": "183.88.214.11",
+    "dialect": "postgres"
+  },
+  "production": {
+    "username": "tadev",
+    "password": "",
+    "database": "cim_dev",
+    "host": "183.88.214.11",
+    "dialect": "postgres"
+  }
+}
